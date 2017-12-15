@@ -1,4 +1,4 @@
-First add BibaViewEngine to csproj and restore packages.
+First add BibaViewEngine from nuget
 
 In `ConfigureServices` method `Startup.cs` file add `.AddBibaViewEngine<AppComponent>()`. The AppComponent is an entry component for our application. We will add it a bit later.
 
