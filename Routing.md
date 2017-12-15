@@ -2,7 +2,7 @@ Routing is the one of the main BVE components. It makes all hard work of compone
 
 > We continue to use project from previews steps.
 
-For implement routing for your app we need to do next steps. First add some additional route. First create two new components called `AboutComponent` and `MainComponent` with templates
+For implement routing for your app we need to do next steps. First add some additional route. But before create two new components called `AboutComponent` and `MainComponent` with templates
 
 ```
 // AboutComponent.cs
@@ -58,3 +58,17 @@ services.AddBibaViewEngine<AppComponent>(routes);
 
 ...
 ```
+Next, add some code to `AppComponent.html`
+
+```
+<h1>([WelcomeText])</h1>
+<a router-path="">Main</a>
+<a router-path="about">About</a>
+<div router-container></div>
+```
+
+Everything is done. Now you can route between "/" and "/about".
+
+> Advanced feature like "Child Routing" is [[here|Child Routing]]
+
+[[Next ->|Client Side]]
