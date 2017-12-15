@@ -1,4 +1,4 @@
-# Welcome to the BibaViewEngine wiki!
+Welcome to the BibaViewEngine wiki!
 
 Docs
 
