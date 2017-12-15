@@ -13,3 +13,4 @@ Docs
 * [[Components|Components]]
 * [[Routing|Routing]]
   * [[Child Routing|Child Routing]]
+* [[Client Side|Client Side]]
