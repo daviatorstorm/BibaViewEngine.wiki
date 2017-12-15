@@ -14,3 +14,4 @@ Docs
 * [[Routing|Routing]]
   * [[Child Routing|Child Routing]]
 * [[Client Side|Client Side]]
+* [[Application Life Cycle|Application Life Cycle]]
