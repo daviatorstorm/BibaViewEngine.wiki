@@ -47,3 +47,5 @@ Now we can add `index.html` file. Go ahead and add it to `wwwroot` folder with c
 
 </html>
 ```
+
+Here `Biba.Start('app')` is required because it starts an engine by making request to server that responds with compiled entry component AppComponent then pastes it to `<app></app>`.
