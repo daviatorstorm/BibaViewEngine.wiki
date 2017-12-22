@@ -29,6 +29,18 @@ Events:
 
 If you want to pass some data to client Component has `Scope` dynamic property. These data will be serialized to json and added to a response and can taken from within `ViewController` that is explained from one of the next steps [[Client Side|Client Side]]
 
+# Passing values to nested component
+
+Lets assume that you have component nested in component and you want to pass some data to it. In parent component  create property Value, create a `Nested` property in nested component with `[Input]` attribute and in the parent component template write the code below
+
+```
+<div>
+   <nested nested="Value" />
+</div>
+```
+
+> Be aware, `Value` and Nested properties must be the same type
+
 # Best practice
 
 As component is injected better to get all required services in constructor and in `OnInit` event do any db accesses and data modifications.
