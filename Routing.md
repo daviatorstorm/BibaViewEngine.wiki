@@ -57,6 +57,28 @@ Next, add some code to `AppComponent.html`
 
 Everything is done. Now you can route between "/" and "/about".
 
+Also, you can use router data in your routes. For example
+
+`new BibaRoute { Path = "view/{id}", Component = typeof(ViewComponent) }`
+
+Then you can get this data in component constructor
+
+```
+using BibaViewEngine;
+using BibaViewEngine.Models;
+
+namespace YouAppNamespace
+{
+    public class ViewComponent: Component
+    {
+        public ViewComponent(RouterData data) {
+            var id = data.GetValue("id");
+        }
+    }
+}
+
+```
+
 Advanced
 * Advanced feature like [[Child Routing|Child Routing]]
 * [[Authorization|Authorization]]
