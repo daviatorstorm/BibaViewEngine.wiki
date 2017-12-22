@@ -23,10 +23,14 @@ and bind it to html template
 Although, base Component class has an events before and after compile, and every component is injected to a AspNetCore base DI system.
 
 Events:
+* `OnInit` - Fires after component instantiates and all required component props are set and before component compiles
 * `OnCompileStart` - Fires before component compiles
 * `OnCompileFinish` - Fires after component compiles
-* `OnInit` - Fires after component instantiates and all required component props are set
 
 If you want to pass some data to client Component has `Scope` dynamic property. These data will be serialized to json and added to a response and can taken from within `ViewController` that is explained from one of the next steps [[Client Side|Client Side]]
+
+# Best practice
+
+As component is injected better to get all required services in constructor and in OnInit event do any db accesses and data modifications.
 
 [[Next ->|Routing]]
