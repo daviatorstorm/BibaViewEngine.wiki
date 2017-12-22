@@ -9,18 +9,12 @@ Lets create our first component.
 Create a directory in root of your project called `Client` and add a class `AppComponent.cs` with text code
 
 ```
-using System.Collections.Generic;
 using BibaViewEngine;
-using BibaViewEngine.Compiler;
-using BibaViewEngine.Interfaces;
 
 namespace YouAppNamespace
 {
     public class AppComponent : Component
     {
-        public AppComponent(BibaCompiler bibaCompiler) : base(bibaCompiler)
-        {
-        }
     }
 }
 ```
@@ -41,12 +35,10 @@ Now we can add `index.html` file. Go ahead and add it to `wwwroot` folder with c
 <html>
 <body>
     <app></app>
-    
-    <script>Biba.Start('app')</script>
 </body>
 </html>
 ```
 
-Here `Biba.Start('app')` is required because it starts an engine by making request to server that responds with compiled entry component AppComponent then pastes it to `<app></app>`.
+Here app tag is required because it starts an engine by making request to server that responds with compiled entry component AppComponent then pastes it to `<app></app>`.
 
 [[Next ->|Components]]
