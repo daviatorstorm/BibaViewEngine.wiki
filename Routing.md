@@ -6,18 +6,12 @@ For implement routing for your app we need to do next steps. First add some addi
 
 ```
 // AboutComponent.cs
-using System.Collections.Generic;
 using BibaViewEngine;
-using BibaViewEngine.Compiler;
-using BibaViewEngine.Interfaces;
 
 namespace YouAppNamespace
 {
     public class AboutComponent : Component
     {
-        public AboutComponent (BibaCompiler bibaCompiler) : base(bibaCompiler)
-        {
-        }
     }
 }
 // AboutComponent.html
@@ -27,18 +21,12 @@ and
 
 ```
 // MainComponent .cs
-using System.Collections.Generic;
 using BibaViewEngine;
-using BibaViewEngine.Compiler;
-using BibaViewEngine.Interfaces;
 
 namespace YouAppNamespace
 {
     public class MainComponent : Component
     {
-        public MainComponent (BibaCompiler bibaCompiler) : base(bibaCompiler)
-        {
-        }
     }
 }
 // MainComponent.html
@@ -69,6 +57,8 @@ Next, add some code to `AppComponent.html`
 
 Everything is done. Now you can route between "/" and "/about".
 
-> Advanced feature like "Child Routing" is [[here|Child Routing]]
+Advanced
+* Advanced feature like [[Child Routing|Child Routing]]
+* [[Authorization|Authorization]]
 
 [[Next ->|Client Side]]
