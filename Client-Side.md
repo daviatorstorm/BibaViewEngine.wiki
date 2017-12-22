@@ -41,3 +41,16 @@ You can create another controller with mark "about" to make sure that you unders
 Although, controller constructor takes some additional arguments
 
 `constructor(element: HTMLElement, router: BibaRouter)`
+
+# HttpClient
+
+If you want to make any request to server you can use `HttpClient`. It is global
+
+`HttpClient`
+* `request<T>(url: string, method: HttpMethod, options?: any): Promise<T | any>`
+
+```
+enum HttpMethod { 
+   GET, POST, PUT, PATCH, DELETE, OPTIONS, HEAD, TRACE, CONNECT 
+}
+```
