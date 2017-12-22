@@ -31,6 +31,6 @@ If you want to pass some data to client Component has `Scope` dynamic property. 
 
 # Best practice
 
-As component is injected better to get all required services in constructor and in OnInit event do any db accesses and data modifications.
+As component is injected better to get all required services in constructor and in `OnInit` event do any db accesses and data modifications.
 
 [[Next ->|Routing]]
