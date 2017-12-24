@@ -9,10 +9,11 @@ Consider a code in `Startup.cs`
 ```
 services.AddBibaViewEngine<AppComponent>(new Routes
 {
-    new BibaRoute { Path = "peofile", Component = typeof(ProfileComponent), Children = new Routes {
+    new BibaRoute { Path = "profile", Component = typeof(ProfileComponent), Handler = Children = new Routes {
             new BibaRoute { Path = "view", Component = typeof(ViewProfileComponent) },
-            new BibaRoute { Path = "view", Component = typeof(EditProfileComponent) }
+            new BibaRoute { Path = "edit", Component = typeof(EditProfileComponent) }
         }
     }
 });
 ```
+
