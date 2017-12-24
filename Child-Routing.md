@@ -18,4 +18,4 @@ services.AddBibaViewEngine<AppComponent>(new Routes
     }
 });
 ```
-Lets assume that we are on main route `localhost:1234/` and you trying to go to the `/profile` route. When request came to server first it will authorized by a `Handler` function and if your function allows it - result will be `Ok` if not - "401". With `401` code client side will stay on previous route.
+In the `ProfileComponent` template you must have a another `<div router-container></div>`. This container will be for child routes. And inside of `ProfileComponent` template you can create some `router-path`s without `/` on the start. It will be treated as child route. Also, if you want only authenticated users to access that routes look at the [[Authorization|Authorization]] doc for more information.
