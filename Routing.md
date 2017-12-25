@@ -50,8 +50,8 @@ Next, add some code to `AppComponent.html`
 
 ```
 <h1>([WelcomeText])</h1>
-<a router-path="">Main</a>
-<a router-path="about">About</a>
+<a router-path="/">Main</a>
+<a router-path="/about">About</a>
 <div router-container></div>
 ```
 
