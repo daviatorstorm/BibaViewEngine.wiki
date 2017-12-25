@@ -15,3 +15,5 @@ Docs
   * [[Child Routing|Child Routing]]
 * [[Client Side|Client Side]]
 * [[Application Life Cycle|Application Life Cycle]]
+* [[Authorization|Authorization]]
+* [[Properties|Properties]]
